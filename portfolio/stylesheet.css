@@ -1,0 +1,91 @@
+*
+{
+   margin: 8px;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'poppins',sans-serif;
+}
+body
+{
+    color: aliceblue;
+}
+.header
+{
+  position: fixed;
+  top: 0%;
+  left: 0;
+  width: 100%;
+  padding: 20px 10%;
+  display:flex;
+  background-position: center;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+.logo{
+    position: relative;
+    font-size: 35px;
+    color: navy
+    text-decoration: none;
+    font-weight: 600px;
+    
+}
+.navbar {
+    display: inline-block;
+    font-size: 25px;
+    color: brown;
+    text-decoration: solid;
+    font-weight: 500;
+    margin-left: 100px;
+    transition: 3s;
+
+}
+.navbar a:hover{
+    color: blue;
+}
+
+.Home
+{
+    position: absolute;
+    width: 2000px;
+    justify-content: space-between;
+    height: 900px;
+    background:url("alokita.png");
+    background-size: contain;
+    background-position: center;
+    padding: 70px 10% 0;
+    align-items: center;
+    display: flex;
+    
+
+}
+.home-content
+{
+    text-align:left;
+    padding-left: 20px;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+}
+h3{
+    font-size: 90px;
+    color: navy;
+}
+p{
+    font-size: 30px;
+    color: navy;
+}
+.about
+{
+    background: url('alokita.png');
+    position: absolute;
+    width: 2000px;
+    justify-content: space-between;
+    height: 900px;
+    background:url("alokita.png");
+    background-size: contain;
+    background-position: center;
+    padding: 70px 10% 0;
+    align-items: center;
+    display: flex;
+}

@@ -1,0 +1,181 @@
+<!-- <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Alokita Rawat — Portfolio</title>
+  <style>
+    /* Reset */
+    * {box-sizing: border-box; margin: 0; padding: 0}
+    html,body{height:100%;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; color:#222}
+
+    :root{
+      --accent:#0ea5a4; /* teal-ish */
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f7fafc;
+      --max-width:1100px;
+    }
+
+    body{background:linear-gradient(180deg, rgba(14,165,164,0.03), rgba(99,102,241,0.02)), var(--bg); padding:20px; display:flex; justify-content:center}
+    .container{width:100%; max-width:var(--max-width);}
+
+    /* Header / Top card */
+    .profile-card{background:var(--card); border-radius:16px; box-shadow:0 6px 20px rgba(16,24,40,0.06); overflow:hidden; display:flex; flex-direction:column}
+    .top{display:flex; gap:20px; padding:26px}
+    .avatar{width:110px; height:110px; border-radius:16px; background:linear-gradient(135deg,var(--accent), #6366f1); display:flex; align-items:center; justify-content:center; color:white; font-weight:700; font-size:28px}
+    .header-info{flex:1}
+    .name{font-size:22px; font-weight:700}
+    .role{color:var(--muted); margin-top:6px}
+    .contact{margin-top:10px; display:flex; gap:12px; flex-wrap:wrap}
+    .contact a{color:var(--muted); text-decoration:none; font-size:14px}
+    .cta{margin-left:auto; display:flex; gap:8px; align-items:center}
+    .btn{background:var(--accent); color:white; padding:10px 14px; border-radius:10px; text-decoration:none; font-weight:600}
+
+    /* Layout: two-column on larger screens */
+    .main{display:grid; grid-template-columns: 280px 1fr; gap:20px; padding:26px; align-items:start}
+
+    /* Sidebar */
+    .sidebar{background:linear-gradient(180deg, #fff, #fbfdff); border-radius:12px; padding:18px; box-shadow:0 4px 18px rgba(16,24,40,0.04)}
+    .section{margin-bottom:18px}
+    .section h3{font-size:14px; color:var(--muted); margin-bottom:10px}
+    .skill{background:#f1f5f9; padding:8px 10px; border-radius:8px; display:inline-block; margin:4px 6px 4px 0; font-size:13px}
+    .info-row{font-size:14px; color:#111; margin-bottom:8px}
+
+    /* Content area */
+    .content{background:#fff; border-radius:12px; padding:18px; box-shadow:0 4px 18px rgba(16,24,40,0.04)}
+    .content h2{font-size:16px; margin-bottom:10px}
+    .item{margin-bottom:14px}
+    .item .meta{font-size:13px; color:var(--muted); margin-bottom:6px}
+    .proj-list{display:grid; gap:10px}
+    .proj{border-left:3px solid rgba(99,102,241,0.12); padding:10px 12px; border-radius:8px; background:linear-gradient(180deg,#fff,#fbfdff)}
+
+    /* Footer */
+    footer{margin-top:14px; text-align:center; color:var(--muted); font-size:13px}
+
+    /* Responsive rules */
+    @media (max-width: 900px){
+      .main{grid-template-columns: 1fr;}
+      .top{flex-direction:row; align-items:center}
+      .avatar{width:90px; height:90px}
+    }
+
+    @media (max-width:600px){
+      body{padding:12px}
+      .top{padding:16px}
+      .main{padding:16px}
+      .name{font-size:20px}
+      .avatar{width:76px; height:76px; font-size:20px}
+      .contact a{font-size:13px}
+      .btn{padding:8px 10px}
+    }
+
+    /* small utility */
+    .muted{color:var(--muted)}
+    .flex{display:flex; gap:10px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="profile-card">
+      <div class="top">
+        <div class="avatar">AR</div>
+        <div class="header-info">
+          <div style="display:flex;align-items:center;gap:12px">
+            <div>
+              <div class="name">Alokita Rawat</div>
+              <div class="role">Computer Science Student — Frontend & Backend Development</div>
+            </div>
+            <div class="cta">
+              <a class="btn" href="#contact">Contact</a>
+              <a class="btn" href="#projects">Projects</a>
+            </div>
+          </div>
+
+          <div class="contact">
+            <a href="tel:+918305507089">📞 8305507089</a>
+            <a href="mailto:rawatalokita@gmail.com">✉ rawatalokita@gmail.com</a>
+            <div class="muted">📍 Civil Lines, Ward No. 9, Banda, Sagar (M.P)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="main">
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+          <div class="section">
+            <h3>Career Objective</h3>
+            <div class="info-row">Dedicated and detail-oriented Computer Science student with a strong foundation in front-end and back-end development. Proficient in HTML, CSS, JavaScript, Python (Django), and PHP.</div>
+          </div>
+
+          <div class="section">
+            <h3>Skills</h3>
+            <div>
+              <span class="skill">HTML</span>
+              <span class="skill">CSS</span>
+              <span class="skill">JavaScript</span>
+              <span class="skill">Python</span>
+              <span class="skill">Django</span>
+              <span class="skill">PHP</span>
+              <span class="skill">MySQL</span>
+            </div>
+          </div>
+
+          <div class="section">
+            <h3>Education</h3>
+            <div class="info-row"><strong>B.Tech (Computer Science)</strong><br/>CGPA: 7.15</div>
+          </div>
+
+          <div class="section">
+            <h3>Languages</h3>
+            <div class="info-row">English, Hindi</div>
+          </div>
+        </aside>
+
+        <!-- CONTENT -->
+        <main class="content">
+          <section id="projects" class="item">
+            <h2>Projects & Internship</h2>
+            <div class="proj-list">
+              <div class="proj">
+                <div style="font-weight:600">Hotel Management Website (Project)</div>
+                <div class="meta">HTML, CSS, JavaScript — Student project</div>
+                <div class="muted">A responsive hotel management UI demonstrating bookings, room listings and admin panel mockups.</div>
+              </div>
+
+              <div class="proj">
+                <div style="font-weight:600">Web Development Internship</div>
+                <div class="meta">HTML, CSS, JS, MySQL</div>
+                <div class="muted">Worked on creating front-end pages and connecting to a MySQL backend for CRUD operations.</div>
+              </div>
+            </div>
+          </section>
+
+          <section class="item">
+            <h2>Experience</h2>
+            <div class="item">
+              <div class="meta">Internship — Web Development</div>
+              <div>Created responsive pages using HTML/CSS, integrated basic JavaScript and form handling, helped with database tasks using MySQL.</div>
+            </div>
+          </section>
+
+          <section id="contact" class="item">
+            <h2>Contact</h2>
+            <div class="item">
+              <p>Feel free to email or call. If you'd like this site as a downloadable ZIP (HTML + assets) or want it converted into a multi-page portfolio, tell me and I'll prepare it.</p>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <footer>
+        © 2025 Alokita Rawat — Built with HTML & CSS • Fully responsive
+      </footer>
+    </div>
+  </div>
+
+  <script>
+    // small progressive enhancement spot for future interactive features
+  </script>
+</body>
+</html> -->

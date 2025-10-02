@@ -1,0 +1,189 @@
+*
+{
+    font-family: arial;
+    color: navy;
+    
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background: #a1c0f3;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+nav {
+    background: #0b3da9;
+    color: #fff;
+    padding: 10px 0;
+    position:relative
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+section {
+    height: 900px;
+    width: 2000px;
+    padding: 20px;
+    margin: 20px;
+    background: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.project {
+    margin-bottom: 20px;
+}
+
+.project h3 {
+    margin: 0;
+}
+
+footer {
+    text-align: center;
+    padding: 10px 0;
+    background: #333;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+h3{
+    font-size: 70px;
+    margin-left: 300px;
+
+}
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size:60px;
+     
+}
+p{
+    font-size: 30px;
+    margin-left: 50px;
+}
+#contact{
+display: flex;
+flex-direction: row;
+background: url('https://tse2.mm.bing.net/th?id=OIP.880NrUEXDIq2yN_oePPgXAHaEK&pid=Api&P=0&h=180');
+background-size: cover;
+}
+.cont2{
+    margin-left: 55px;
+}
+input{
+    font-size: 50px;
+    height: 50px;
+    width: 400px;
+    flex-direction: column;
+    margin-left: 500px;
+    margin-top: 30px;
+    border: 5px solid black;
+    border-radius: 20px;
+    color:black;
+}
+input:hover{
+    box-shadow: 3px 3px 3px white;
+}
+button{
+margin-left: 525px;
+height: 50px;
+width: 380px;
+border: 5px solid black;
+border-radius:20px ;
+}
+button:hover{
+    box-shadow: 3px 3px 3px white;
+}
+textarea{
+    height: 50px;
+    width: 600px;
+    margin: 30px;
+    border: 5px solid black;
+    position:relative;
+    right: -370px;
+    border-radius: 20px;
+}
+textarea:hover{
+    box-shadow: 3px 3px 3px white;
+}
+#para
+{
+    text-align: justify;
+    justify-content: space-between;
+}
+#par
+{
+    border: none;
+    width: 1200px;
+    margin-left: 600px;
+    position: relative;
+    top: 60px;
+
+}
+.box{
+    height: 300px;
+    width: 200px;
+    border: 6px solid navy;
+    display: inline-block;
+    border-radius: 20px;
+    margin: 40px;
+    background-size: cover;
+}
+.box:hover{
+    box-shadow: 5px 5px 5px white;
+}
+.box:hover .moreinfo
+{
+    display: block;
+}
+H4{
+    font-size: 30px;
+    margin-bottom: 700px;
+    text-align: center;
+    margin-top:  70px;
+
+}
+.info
+{
+    color:white;
+}
+#skill
+{
+    background-size: cover;
+    display: flex;
+    flex-direction: row;
+
+}
+.moreinfo{
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}

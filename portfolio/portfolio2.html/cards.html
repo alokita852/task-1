@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Heading Hover with Description Card</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+.container {
+    position: relative;
+}
+
+.heading {
+    font-size: 2rem;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.heading:hover {
+    color: #007BFF; /* Change color on hover */
+}
+
+.description-card {
+    display: none; /* Hide the card by default */
+    position: absolute;
+    top: 50px; /* Position below the heading */
+    left: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+.heading:hover + .description-card {
+    display: block; /* Show the card on hover */
+}
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="heading">Hover over me!</h1>
+        <div class="description-card">
+            <p>This is the description that appears when you hover over the heading. You can add more information here.</p>
+        </div>
+    </div>
+</body>
+</html>
+
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+.container {
+    position: relative;
+}
+
+.heading {
+    font-size: 2rem;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.heading:hover {
+    color: #007BFF; /* Change color on hover */
+}
+
+.description-card {
+    display: none; /* Hide the card by default */
+    position: absolute;
+    top: 50px; /* Position below the heading */
+    left: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+.heading:hover + .description-card {
+    display: block; /* Show the card on hover */
+}
+Explanation
+HTML Structure:
+
+A simple structure with a heading (<h1>) and a description card (<div class="description-card">).
+The description card contains a paragraph with the text that will be displayed on hover.
+CSS Styles:
+
+The body is styled to center the content both vertically and horizontally.
+The heading has a hover effect that changes its color.
+The description card is initially hidden (display: none;) and is positioned absolutely below the heading.
+When the heading is hovered over, the adjacent description card is displayed (display: block;).
+Result
+When you hover over the heading "Hover over me!", the description card will appear below it, providing additional information. You can customize the styles further to match your design preferences.
+
+
+
+
+Bookmark message
+Copy message
+
+
+Enable Notifications
+People Also Ask
+Can you provide a complete code example for the hover effect?
+What are best practices for responsive design in this context?
+How can I add animations to the hover effect
